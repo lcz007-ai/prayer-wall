@@ -19,7 +19,7 @@
     "@alicloud/dysmsapi20170525": "^2.0.0",
     "@alicloud/openapi-client": "^0.4.6",
     "@capacitor/android": "^8.5.0",
-    "@capacitor/cli": "^8.5.0",
+    "@capacitor/cli": "^9.2.0",
     "@capacitor/core": "^8.5.0",
     "better-sqlite3": "^13.0.3",
     "dotenv": "^16.4.5",
